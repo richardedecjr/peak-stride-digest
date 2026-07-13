@@ -38,8 +38,12 @@ INDUSTRY_KEYWORDS = [
 # Go to google.com/alerts → search for a company → click the RSS icon → copy the URL.
 # Great for Glassdoor: search "ezCater site:glassdoor.com" and create an alert.
 GOOGLE_ALERTS_RSS = {
-    # "ezCater Glassdoor":          "https://www.google.com/alerts/feeds/XXXXX/XXXXX",
-    # "Gusto Glassdoor":            "https://www.google.com/alerts/feeds/XXXXX/XXXXX",
+    "ezCater Glassdoor":           "https://www.google.com/alerts/feeds/07153503718449271828/16803753425441869025",
+    "Gusto Glassdoor":             "https://www.google.com/alerts/feeds/07153503718449271828/4470114650217409998",
+    "Okta Glassdoor":              "https://www.google.com/alerts/feeds/07153503718449271828/7794851105529226718",
+    "Affinity Solutions Glassdoor":"https://www.google.com/alerts/feeds/07153503718449271828/9761360966897025950",
+    "Frontrunner Bus Group Glassdoor":"https://www.google.com/alerts/feeds/07153503718449271828/9525247996840330552",
+    "Sonos Glassdoor":             "https://www.google.com/alerts/feeds/07153503718449271828/12786693297768095757",
 }
 
 # ============================================================
